@@ -9,10 +9,16 @@ This is an unofficial project and is not affiliated with or endorsed by the list
 
 ## Included websites
 
-- <img src="AntonApp/favicon.ico" width="24" height="24" alt="ANTON icon" /> [ANTON](https://anton.app/)
-- <img src="DuolingoApp/favicon.ico" width="24" height="24" alt="Duolingo icon" /> [Duolingo](https://www.duolingo.com/)
-- <img src="FadfahrAusbildungDesktop/favicon.ico" width="24" height="24" alt="Die Radfahrausbildung icon" /> [Die Radfahrausbildung](https://www.die-radfahrausbildung.de/)
-- <img src="JvfgchamSharepointDesktop/favicon.ico" width="24" height="24" alt="JVFG Cham SharePoint icon" /> [JVFG Cham SharePoint](https://jvfgcham-my.sharepoint.com/)
-- <img src="LearningViewDesktop/favicon.ico" width="24" height="24" alt="LearningView icon" /> [LearningView](https://learningview.org/app/#!/)
-- <img src="LichessDesktop/favicon.ico" width="24" height="24" alt="Lichess icon" /> [Lichess](https://lichess.org/)
-- <img src="SchuleInfoportal1Desktop/favicon.ico" width="24" height="24" alt="Schule-Infoportal icon" /> [Schule-Infoportal](https://schueler.schule-infoportal.de/)
+<img src="Websites/AntonApp/favicon.ico" width="24" height="24" alt="ANTON icon" /> [ANTON](https://anton.app/)
+
+<img src="Websites/DuolingoApp/favicon.ico" width="24" height="24" alt="Duolingo icon" /> [Duolingo](https://www.duolingo.com/)
+
+<img src="Websites/FadfahrAusbildungApp/favicon.ico" width="24" height="24" alt="Die Radfahrausbildung icon" /> [Die Radfahrausbildung](https://www.die-radfahrausbildung.de/)
+
+<img src="Websites/JvfgchamSharepointApp/favicon.ico" width="24" height="24" alt="JVFG Cham SharePoint icon" /> [JVFG Cham SharePoint](https://jvfgcham-my.sharepoint.com/)
+
+<img src="Websites/LearningViewApp/favicon.ico" width="24" height="24" alt="LearningView icon" /> [LearningView](https://learningview.org/app/#!/)
+
+<img src="Websites/LichessApp/favicon.ico" width="24" height="24" alt="Lichess icon" /> [Lichess](https://lichess.org/)
+
+<img src="Websites/SchuleInfoportal1App/favicon.ico" width="24" height="24" alt="Schule-Infoportal icon" /> [Schule-Infoportal](https://schueler.schule-infoportal.de/)
