@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<ApplicationIcon>favicon.ico</ApplicationIcon>
+		<StartupObject>DesktopWebsite.MainWindow</StartupObject>
+		<AssemblyName>LearningViewApp</AssemblyName>
+	</PropertyGroup>
+	<ItemGroup>
+		<Content Include="favicon.ico" />
+		<Resource Include="favicon.ico" />
+		<ProjectReference Include="..\..\Core\Core.csproj" />
+	</ItemGroup>
+</Project>

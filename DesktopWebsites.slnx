@@ -1,15 +1,20 @@
 <Solution>
+  <Folder Name="/Core/">
+    <Project Path="Core/Core.csproj" />
+  </Folder>  
+  <Folder Name="/Websites/">
+    <Project Path="Websites/AntonApp/AntonApp.csproj" />
+    <Project Path="Websites/DuolingoApp/DuolingoApp.csproj" />
+    <Project Path="Websites/FadfahrAusbildungApp/FadfahrAusbildungApp.csproj" />
+    <Project Path="Websites/JvfgchamSharepointApp/JvfgchamSharepointApp.csproj" />
+    <Project Path="Websites/LearningViewApp/LearningViewApp.csproj" />
+    <Project Path="Websites/LichessApp/LichessApp.csproj" />
+    <Project Path="Websites/SchuleInfoportal1App/SchuleInfoportal1App.csproj" />
+  </Folder>
   <Folder Name="/Solution Items/">
     <File Path="Directory.Build.props" />
     <File Path="Directory.Packages.props" />
     <File Path="LICENSE.txt" />
     <File Path="README.md" />
   </Folder>
-  <Project Path="AntonApp/AntonApp.csproj" />
-  <Project Path="DuolingoApp/DuolingoApp.csproj" />
-  <Project Path="FadfahrAusbildungDesktop/FadfahrAusbildungDesktop.csproj" />
-  <Project Path="JvfgchamSharepointDesktop/JvfgchamSharepointDesktop.csproj" />
-  <Project Path="LearningViewDesktop/LearningViewDesktop.csproj" />
-  <Project Path="LichessDesktop/LichessDesktop.csproj" />
-  <Project Path="SchuleInfoportal1Desktop/SchuleInfoportal1Desktop.csproj" />
 </Solution>
