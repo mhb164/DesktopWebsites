@@ -22,3 +22,5 @@ This is an unofficial project and is not affiliated with or endorsed by the list
 <img src="Websites/LichessApp/favicon.ico" width="24" height="24" alt="Lichess icon" /> [Lichess](https://lichess.org/)
 
 <img src="Websites/SchuleInfoportal1App/favicon.ico" width="24" height="24" alt="Schule-Infoportal icon" /> [Schule-Infoportal](https://schueler.schule-infoportal.de/)
+
+<img src="Websites/JugendwettbewerbInformatikApp/favicon.ico" width="24" height="24" alt="Jugendwettbewerb Informatik icon" /> [Jugendwettbewerb Informatik](https://jwinf.de/)

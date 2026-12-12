@@ -6,6 +6,7 @@
     <Project Path="Websites/AntonApp/AntonApp.csproj" />
     <Project Path="Websites/DuolingoApp/DuolingoApp.csproj" />
     <Project Path="Websites/FadfahrAusbildungApp/FadfahrAusbildungApp.csproj" />
+    <Project Path="Websites/JugendwettbewerbInformatikApp/JugendwettbewerbInformatikApp.csproj" />
     <Project Path="Websites/JvfgchamSharepointApp/JvfgchamSharepointApp.csproj" />
     <Project Path="Websites/LearningViewApp/LearningViewApp.csproj" />
     <Project Path="Websites/LichessApp/LichessApp.csproj" />
